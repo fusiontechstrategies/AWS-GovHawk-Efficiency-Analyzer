@@ -1,3 +1,3 @@
-boto3==1.44.12
-botocore==1.44.12
+boto3==1.44.18
+botocore==1.44.18
 reportlab==5.1.2
